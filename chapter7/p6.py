@@ -11,7 +11,15 @@ def factorial(number):
 
 
 def main():
-    number = int(input("Enter a non-negative integer: "))
+    while True:
+        try:
+            number = int(input("Enter a non-negative integer: ").strip())
+            if number < 0:
+                raise ValueError
+        except ValueError:
+            print("Please enter a whole number that is zero or greater.")
+            continue
+        break
     print("The factorial of", number, "is", factorial(number))
 
 
