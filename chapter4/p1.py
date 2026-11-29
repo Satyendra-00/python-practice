@@ -1,17 +1,7 @@
-marks=[]
-marks1=int(input("Enter the first mark: "))
-marks.append(marks1)
-print(marks)
-marks2=int(input("Enter the second mark: "))
-marks.append(marks2)
-marks3=int(input("Enter the third mark: "))
-marks.append(marks3)
-marks4=int(input("Enter the fourth mark: "))
-marks.append(marks4)
-marks5=int(input("Enter the fifth mark: "))
-marks.append(marks5)
-print(marks)
-marks6=int(input("Enter the sixth mark: "))
-marks.append(marks6)
+marks = [
+    int(input(f"Enter mark {index}: "))
+    for index in range(1, 7)
+]
+print("Entered marks:", marks)
 marks.sort()
-print(marks)
+print("Sorted marks:", marks)
