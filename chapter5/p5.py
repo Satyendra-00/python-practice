@@ -1,18 +1,9 @@
-d={}
-name=input("Enter your name:")
-language=input("Enter your language:")
-d.update({name:language})
+"""Collect four people's preferred programming languages."""
 
-name=input("Enter your name:")
-language=input("Enter your language:")
-d.update({name:language})
+languages = {}
+for _ in range(4):
+    name = input("Enter your name: ").strip()
+    language = input("Enter your language: ").strip()
+    languages[name] = language
 
-name=input("Enter your name:")
-language=input("Enter your language:")
-d.update({name:language})
-
-name=input("Enter your name:")
-language=input("Enter your language:")
-d.update({name:language})
-
-print(d)
+print(languages)
